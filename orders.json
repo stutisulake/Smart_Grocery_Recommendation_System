@@ -1,0 +1,65 @@
+[
+  {
+    "order_id": 100001,
+    "customer": "customer",
+    "items": [
+      "Rice x2",
+      "Milk x1",
+      "Eggs x1"
+    ],
+    "total": 195,
+    "payment": "Cash on Delivery",
+    "time": "10 Apr 2026, 10:30 AM",
+    "status": "Confirmed"
+  },
+  {
+    "order_id": 100002,
+    "customer": "customer",
+    "items": [
+      "Bread x1",
+      "Butter x1",
+      "Tea x1"
+    ],
+    "total": 220,
+    "payment": "Credit / Debit Card",
+    "time": "12 Apr 2026, 02:15 PM",
+    "status": "Confirmed"
+  },
+  {
+    "order_id": 100003,
+    "customer": "rutuja",
+    "items": [
+      "Apples x2",
+      "Bananas x1",
+      "Yogurt x1"
+    ],
+    "total": 382,
+    "payment": "PhonePe",
+    "time": "13 Apr 2026, 11:00 AM",
+    "status": "Confirmed"
+  },
+  {
+    "order_id": 100004,
+    "customer": "rutuja",
+    "items": [
+      "Coffee x1",
+      "Sugar x2",
+      "Biscuits x3"
+    ],
+    "total": 335,
+    "payment": "PayPal",
+    "time": "14 Apr 2026, 06:45 PM",
+    "status": "Confirmed"
+  },
+  {
+    "order_id": 275211,
+    "customer": "rutuja",
+    "items": [
+      "Bread x1"
+    ],
+    "total": 37,
+    "payment": "Cash on Delivery",
+    "time": "15 Apr 2026, 12:13 PM",
+    "status": "Confirmed"
+  }
+]
